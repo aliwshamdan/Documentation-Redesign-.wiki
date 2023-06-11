@@ -11,3 +11,11 @@ Once the Gaithersburg Campus was on track with reporting our team started to wor
 I was tasked with manually running any data that was requested by cliental. The cliental requesting the data were very important personnel on campus. This personnel could range from the Director of Opertions on the Security Contract to the Head of Saftey for AstraZeneca Gaithersburg.
 
 These reports trickled down to various Project Managers and Site Supervisors assigned to the AstraZeneca sites. This meant I had to meet with said personnel to discuss how the reporting worked and what the data actually meant (why it was important and how it can help improve operations as a unified proccess). 
+
+Aside from reporting, I rewrote all of the General Orders and Special Orders at the Gaithersburg AstraZeneca. 
+After a company merger with Allied Universal, our contract required for all of our documentation to allign with Allied Universals values and principals under the newly negotiated contract. 
+This was a very large project in scope. Having to transform outdated material into a "modern standard" while juggling a management and systems administrator position was challenging. 
+
+The newly issued orders were sent out for approval to higher management and then sent to the staff on the Security Contract for a signature of Acknowledgement.
+
+Since the General Orders and Special Orders were updated this meant that any training material referenced in these orders needed to be updated as well. All of the PowerPoint slide decks and resources were updated to allign with the material referenced within the orders. 
